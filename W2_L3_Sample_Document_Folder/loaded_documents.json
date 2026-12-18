@@ -1,0 +1,52 @@
+[
+  {
+    "source": "01_returns_policy.txt",
+    "text": "Returns policy\nCustomers may return unused items within 30 days of delivery. Include the order number and original packaging. Refunds are issued to the original payment method after inspection.\n",
+    "chars": 194
+  },
+  {
+    "source": "02_shipping_faq.txt",
+    "text": "Shipping FAQ\nStandard delivery takes 3 to 5 business days. Express delivery takes 1 to 2 business days where available. Tracking details are emailed when an order ships.\n",
+    "chars": 170
+  },
+  {
+    "source": "03_warranty_policy.txt",
+    "text": "Warranty policy\nThe fictional NovaDesk range includes a one-year warranty for manufacturing defects. Accidental damage and normal wear are excluded. Keep your proof of purchase.\n",
+    "chars": 178
+  },
+  {
+    "source": "04_account_faq.txt",
+    "text": "Account FAQ\nTo reset your password, select Forgot password on the sign-in page. A reset link is sent to your registered email address. Never share your password or verification code.\n",
+    "chars": 183
+  },
+  {
+    "source": "05_privacy_policy.txt",
+    "text": "Privacy FAQ\nWe collect contact details to fulfil orders and provide support. Customers may request a copy of their personal information or ask for corrections through the support portal.\n",
+    "chars": 187
+  },
+  {
+    "source": "06_product_keyboard.txt",
+    "text": "NovaDesk K20 keyboard\nThe K20 connects using USB-C and features a compact layout. It supports Windows, macOS and Linux. Clean the keys with a dry, soft cloth.\n",
+    "chars": 159
+  },
+  {
+    "source": "07_product_headset.txt",
+    "text": "NovaDesk H10 headset\nThe H10 includes an adjustable microphone and in-line volume controls. Connect the headset to a compatible USB port before selecting it in audio settings.\n",
+    "chars": 176
+  },
+  {
+    "source": "08_product_dock.txt",
+    "text": "NovaDesk D4 dock\nThe D4 provides two USB-A ports, HDMI and Ethernet. Display support depends on the host computer. Use the supplied power adapter.\n",
+    "chars": 147
+  },
+  {
+    "source": "09_troubleshooting.txt",
+    "text": "Troubleshooting FAQ\nIf a device is not recognised, reconnect it and try another port. Restart the application and check the operating system settings before contacting support.\n",
+    "chars": 177
+  },
+  {
+    "source": "10_multilingual_support.txt",
+    "text": "International support\nFor Spanish enquiries, use the help centre option Atención al cliente. Example location: Bengaluru, India (ಬೆಂಗಳೂರು). Support can assist with orders and product setup.\n",
+    "chars": 190
+  }
+]

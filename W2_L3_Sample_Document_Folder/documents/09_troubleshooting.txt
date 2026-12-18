@@ -1,0 +1,2 @@
+Troubleshooting FAQ
+If a device is not recognised, reconnect it and try another port. Restart the application and check the operating system settings before contacting support.

@@ -1,0 +1,22 @@
+[
+    {
+        "Customer": "Ravi",
+        "review_text": "The product is excellent and easy to use",
+        "sentiment": "positive"
+    },
+    {
+        "Customer": "Anita",
+        "review_text": "Very slow delivery and poor packaging",
+        "sentiment": "negative"
+    },
+    {
+        "Customer": "John",
+        "review_text": "Amazing product, I really love this",
+        "sentiment": "positive"
+    },
+    {
+        "Customer": "Priya",
+        "review_text": "The product is bad and disappointing",
+        "sentiment": "negative"
+    }
+]

@@ -1,0 +1,2 @@
+Account FAQ
+To reset your password, select Forgot password on the sign-in page. A reset link is sent to your registered email address. Never share your password or verification code.

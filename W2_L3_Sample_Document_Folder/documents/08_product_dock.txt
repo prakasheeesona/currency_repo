@@ -1,0 +1,2 @@
+NovaDesk D4 dock
+The D4 provides two USB-A ports, HDMI and Ethernet. Display support depends on the host computer. Use the supplied power adapter.
